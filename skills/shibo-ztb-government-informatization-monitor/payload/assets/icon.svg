@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="政务信息化项目监控助手图标">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2456"/>
+      <stop offset="1" stop-color="#2C5BA8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="48" y="48" width="928" height="928" rx="150" ry="150" fill="url(#base)"/>
+
+  <polygon points="820,48 976,48 976,206" fill="#628CD6"/>
+  <polygon points="820,48 976,206 820,206" fill="#A0BEEC"/>
+
+  <circle cx="512" cy="272" r="28" fill="#FFDE8C"/>
+
+  <polygon points="352,448 672,448 512,318" fill="#FFFFFF"/>
+  <rect x="352" y="448" width="320" height="38" fill="#FFDE8C"/>
+
+  <g fill="#FFFFFF">
+    <rect x="368" y="486" width="40" height="220"/>
+    <rect x="456" y="486" width="40" height="220"/>
+    <rect x="544" y="486" width="40" height="220"/>
+    <rect x="632" y="486" width="40" height="220"/>
+    <rect x="332" y="706" width="360" height="42"/>
+  </g>
+
+  <line x1="240" y1="812" x2="800" y2="812" stroke="#FFDE8C" stroke-width="20" stroke-linecap="round"/>
+</svg>
